@@ -1,0 +1,48 @@
+body {
+  background: #fff7f0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5em;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.timer {
+  background: #ffe3d8;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+#time {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.notes, .doodles {
+  margin-bottom: 30px;
+}
+
+.doodles img {
+  width: 45%;
+  margin: 5px;
+  border-radius: 10px;
+}
+
+footer {
+  font-size: 0.9em;
+  color: #999;
+}
